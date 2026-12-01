@@ -2,7 +2,6 @@
 
 **Sarix Studio** · Tek düğmeyle temiz, parlak vokal. EQ, kompresör bilmene gerek yok.
 
-> Şu an **deneme (beta)** sürümünde. Ses ayarları dinlenerek düzeltilecek.
 
 ## Ne yapar?
 
@@ -14,11 +13,11 @@ Vokal kanalına efekt olarak takılır. Üç düğme var:
 | **Parlat** | Sesi öne çıkarır, toparlar; "s" seslerinin batmasını kendiliğinden azaltır |
 | **Oda** | Sese ortam katar: kurudan salona |
 
-Sağda **Çıkış** düğmesi ve seviye göstergeleri var. Ses en sonda tavanı aşmaz, patlamaz. Gecikme yok: kayıt yaparken rahatça dinleyebilirsin.
+Üstte **hazır ayarlar** (Doğal, Rap, Pop, Konuşma, Türkü / Arabesk) ve **Dinle: Önce / Sonra** anahtarı var: tek tıkla ham sesinle efektli sesini karşılaştırırsın. Sağda **Çıkış** düğmesi ve seviye göstergeleri var. Ses en sonda tavanı aşmaz, patlamaz. Gecikme yok: kayıt yaparken rahatça dinleyebilirsin.
 
 ## İndir
 
-En son sürüm: **[Releases](../../releases)** sayfası.
+En son sürüm: **[Releases](../../releases/latest)** sayfası.
 
 | Sistem | Dosya |
 |---|---|
@@ -27,6 +26,8 @@ En son sürüm: **[Releases](../../releases)** sayfası.
 | Linux | `VoxX-linux.zip`: aç, `install.sh` çalıştır |
 
 Kurulumla iki şey gelir: DAW'da kullanılan **plugin** ve DAW'sız açılan **VoxX uygulaması** (mikrofonla canlı denemek için).
+
+**Bir kez kurman yeter.** Yeni sürüm çıkınca VoxX'in üstünde **Güncelle** düğmesi görünür; basınca yeni sürüm iner ve kurulur.
 
 ## macOS
 
