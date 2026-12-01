@@ -1,0 +1,50 @@
+# VoxX
+
+**Sarix Studio** · Tek düğmeyle temiz, parlak vokal. EQ, kompresör bilmene gerek yok.
+
+> Şu an **deneme (beta)** sürümünde. Ses ayarları dinlenerek düzeltilecek.
+
+## Ne yapar?
+
+Vokal kanalına efekt olarak takılır. Üç düğme var:
+
+| Düğme | Ne yapar |
+|---|---|
+| **Temizle** | Alttaki uğultuyu, boğukluğu ve hafif arka plan gürültüsünü alır |
+| **Parlat** | Sesi öne çıkarır, toparlar; "s" seslerinin batmasını kendiliğinden azaltır |
+| **Oda** | Sese ortam katar: kurudan salona |
+
+Sağda **Çıkış** düğmesi ve seviye göstergeleri var. Ses en sonda tavanı aşmaz, patlamaz. Gecikme yok: kayıt yaparken rahatça dinleyebilirsin.
+
+## İndir
+
+En son sürüm: **[Releases](../../releases)** sayfası.
+
+| Sistem | Dosya |
+|---|---|
+| macOS (Apple Silicon + Intel) | `VoxX-macos.pkg`: çift tıkla, kur |
+| Windows 10/11 (64-bit) | `VoxX-windows.exe`: çift tıkla, kur |
+| Linux | `VoxX-linux.zip`: aç, `install.sh` çalıştır |
+
+Kurulumla iki şey gelir: DAW'da kullanılan **plugin** ve DAW'sız açılan **VoxX uygulaması** (mikrofonla canlı denemek için).
+
+## macOS
+
+1. `VoxX-macos.pkg` dosyasına çift tıkla.
+2. "Doğrulanamayan geliştirici" uyarısı çıkarsa: **Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç**, sonra dosyayı tekrar aç.
+3. Devam → Yükle (Mac şifren istenir).
+4. Plugin AU ve VST3 olarak kurulur. Uygulama: **Uygulamalar → VoxX**.
+
+## Windows
+
+1. `VoxX-windows.exe` dosyasına çift tıkla.
+2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa: **Ek bilgi → Yine de çalıştır**.
+3. Kur. Plugin `C:\Program Files\Common Files\VST3` klasörüne gider.
+
+## Linux
+
+Zip'i aç, klasörde `./install.sh` çalıştır. VST3 `~/.vst3`, LV2 `~/.lv2` içine kurulur (sudo gerekmez).
+
+## DAW'da açma
+
+Plugin listesini yeniden tara. FL Studio: **Options → Manage plugins → Find plugins**. Logic: açılışta kendisi tarar. Reaper: **Preferences → Plug-ins → VST → Re-scan**. VoxX, *Sarix Studio* altında **efekt** olarak görünür; vokal kanalının efekt yuvasına ekle.
