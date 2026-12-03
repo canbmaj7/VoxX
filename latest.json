@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "page": "https://github.com/canbmaj7/VoxX/releases/tag/v0.1.1",
-  "macPkg": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.1/VoxX-macos.pkg",
-  "winExe": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.1/VoxX-windows.exe",
-  "linuxZip": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.1/VoxX-linux.zip"
+  "version": "0.1.2",
+  "page": "https://github.com/canbmaj7/VoxX/releases/tag/v0.1.2",
+  "macPkg": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.2/VoxX-macos.pkg",
+  "winExe": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.2/VoxX-windows.exe",
+  "linuxZip": "https://github.com/canbmaj7/VoxX/releases/download/v0.1.2/VoxX-linux.zip"
 }
